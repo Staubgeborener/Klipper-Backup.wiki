@@ -1,5 +1,3 @@
-# Installation
-
 ## git
 This step should be clear to everyone, you need [git](https://git-scm.com/download/linux) for all this.
 
