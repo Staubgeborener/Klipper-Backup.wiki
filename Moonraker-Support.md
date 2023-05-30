@@ -3,8 +3,9 @@
 ```shell
 cd ~
 git clone https://github.com/Staubgeborener/klipper-backup
-cp ./klipper-backup/.env.example ./klipper-backup/.env
+cp ./klipper-backup/.env.example ./repository-name/.env
 ```
+([Again](../Installation#clone-repository), `repository-name` is the name of **your** repository!)
 
 2. Now, add this section to your `moonraker.conf` to get latest updates:
 
@@ -19,3 +20,5 @@ primary_branch: main
 ```
 
 3. A firmware/machine restart is always good at this point.
+
+Let's move on: [Configuration](Configuration)
