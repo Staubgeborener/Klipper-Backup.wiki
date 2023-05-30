@@ -22,3 +22,7 @@ primary_branch: main
 (Keep an eye to line #3 `path`)
 
 3. A firmware/machine restart is always good at this point.
+
+***
+
+Let's move on: [Configuration](Configuration)
