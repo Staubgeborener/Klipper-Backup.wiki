@@ -26,7 +26,7 @@ Now the new repository has to be cloned to the machine. Login to your machine vi
 ```shell
 git clone https://github.com/username/repository-name/
 ```
-Where `username` is your GitHub username and `repository-name` is the given name of your [fresh created repository](https://github.com/Staubgeborener/klipper-backup/wiki/installation/_edit#prepare-github-repository). You can simply copy/paste this information from your web browser.
+Where `username` is your GitHub username and `repository-name` is the given name of your [fresh created repository](#prepare-github-repository). You can simply copy/paste this information from your web browser.
 
 ## Now you have to choose the way of implementation
 [1. For future moonraker updates (**recommended**)](moonraker-support)
