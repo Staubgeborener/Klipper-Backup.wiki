@@ -22,7 +22,7 @@ The most important part in the next window is here to give the repository a name
 Copy the new token, you will need this later.
 
 ## Clone repository
-Now the new repository has to be cloned to the machine. Login to your machine via `ssh` and run this command:
+Now the new repository has to be cloned to the machine. Login to your machine via `ssh` and at first, let's be sure you are in your `home` directory, so run `cd ~`. Now run this command in order to clone the repository:
 ```shell
 git clone https://github.com/username/repository-name/
 ```
