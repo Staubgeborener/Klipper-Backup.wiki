@@ -6,7 +6,6 @@ git clone https://github.com/Staubgeborener/klipper-backup
 cp ./klipper-backup/.env.example ./klipper-backup/.env
 ```
 
-
 2. Now, add this section to your `moonraker.conf` to get latest updates:
 
 ```ini
