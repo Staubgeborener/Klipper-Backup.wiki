@@ -1,5 +1,34 @@
 # Installation
 
-[1. For future moonraker updates (recommended)](moonraker-support)
+## git
+This step should be clear to everyone, you need [git](https://git-scm.com/download/linux) for all this.
+
+## Prepare GitHub repository
+1. Log in to GitHub
+2. Click on the `+` in the upper right corner
+3. Click on "New repository"
+
+![create-github-repository](https://i.imgur.com/pMKBQWt.png)
+
+The most important part in the next window is here to give the repository a name, you will need this later.
+
+## Create GitHub token
+1. In GitHub, click on the profile in the upper right corner
+2. click "Settings"
+3. click "Developer settings"
+4. click "Personal access tokens"
+5. Generate new token
+
+Copy the new token, you will need this later.
+
+## Clone repository
+Now the new repository has to be cloned to the machine. Login to your machine via `ssh` and run this command:
+```shell
+git clone https://github.com/username/repository-name/
+```
+Where `username` is your GitHub username and `repository-name` is the given name of your [fresh created repository](https://github.com/Staubgeborener/klipper-backup/wiki/installation/_edit#prepare-github-repository). You can simply copy/paste this information from your web browser.
+
+## Now you have to choose the way of implementation
+[1. For future moonraker updates (**recommended**)](moonraker-support)
 
 [2. Independent of moonraker (manual updates necessary, i.e. with shell)](manual-updates)
