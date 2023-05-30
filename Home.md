@@ -1,4 +1,4 @@
-# This wiki provides a complete setp-by-step guide to set up [klipper-backup 💾](https://github.com/Staubgeborener/klipper-backup)
+# This wiki provides a complete step-by-step guide to set up [klipper-backup 💾](https://github.com/Staubgeborener/klipper-backup). This guide is specified for the implementation on a Unix system.
 
 [1. Installation](installation)
 
