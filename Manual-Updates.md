@@ -1,4 +1,4 @@
-This one is pretty simple, run this command:
+This one is pretty simple, run the installation script:
 
 ```shell
 curl -Lsk 'https://github.com/Staubgeborener/klipper-backup/raw/main/install.sh' | bash
