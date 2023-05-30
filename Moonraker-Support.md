@@ -25,4 +25,8 @@ primary_branch: main
 
 ***
 
+**How to use:** You can now update the script at any time via moonraker.
+
+***
+
 Let's move on: [Configuration](Configuration)
