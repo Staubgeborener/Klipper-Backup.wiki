@@ -11,3 +11,7 @@ Now copy the `.env` file into your own repository:
 cp ./klipper-backup/.env.example ./repository-name/.env
 ```
 ([Again](https://github.com/Staubgeborener/klipper-backup/wiki/Installation#clone-repository), `repository-name` is the name of **your** repository!)
+
+***
+
+Let's move on: [Configuration](Configuration)
