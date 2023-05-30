@@ -1,7 +1,7 @@
 # git
 This step should be clear to everyone, you need [git](https://git-scm.com/download/linux) for all this.
 
-## Prepare GitHub repository
+# Prepare GitHub repository
 1. Log in to GitHub
 2. Click on the `+` in the upper right corner
 3. Click on "New repository"
@@ -10,7 +10,7 @@ This step should be clear to everyone, you need [git](https://git-scm.com/downlo
 
 The most important part in the next window is here to give the repository a name, you will need this later.
 
-## Create GitHub token
+# Create GitHub token
 1. In GitHub, click on the profile in the upper right corner
 2. click "Settings"
 3. click "Developer settings"
@@ -19,7 +19,7 @@ The most important part in the next window is here to give the repository a name
 
 Copy the new token, you will need this later.
 
-## Clone repository
+# Clone repository
 Now the new repository has to be cloned to the machine. Login to your machine via `ssh` and at first, let's be sure you are in your `home` directory, so run `cd ~`. Now run this command in order to clone the repository:
 ```shell
 git clone https://github.com/username/repository-name/
@@ -28,7 +28,7 @@ Where `username` is your GitHub username and `repository-name` is the given name
 
 **To avoid misunderstandings: On the next pages, your cloned repository will be referred to as `repository-name`.**
 
-## Now you have to choose the way of implementation
+# Now you have to choose the way of implementation
 [1. For future moonraker updates (**recommended**)](Moonraker-Support)
 
 [2. Independent of moonraker (manual updates necessary, i.e. with shell)](Manual-Updates)
