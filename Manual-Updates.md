@@ -1,4 +1,3 @@
-
 This one is pretty simple, run the installation script:
 
 ```shell
