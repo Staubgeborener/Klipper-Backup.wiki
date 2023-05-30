@@ -12,12 +12,14 @@ cp ./klipper-backup/.env.example ./repository-name/.env
 ```ini
 [update_manager client klipper-backup]
 type: git_repo
-path: ~/klipper-backup
+path: ~/repository-name
 origin: https://github.com/Staubgeborener/klipper-backup.git
 install_script: install.sh
 is_system_service: False
 primary_branch: main
 ```
+
+(Keep an eye to line #3 `path`)
 
 3. A firmware/machine restart is always good at this point.
 
