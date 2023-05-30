@@ -11,4 +11,4 @@ For example: Since I like to sort the files in appropriate folders, I have adjus
 
 ***
 
-Last, but not least: `[Execute](execute)`
+Last, but not least: [Execute](execute)
