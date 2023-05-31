@@ -1,6 +1,7 @@
+## .env
+
 Now you need your [GitHub token](https://github.com/Staubgeborener/klipper-backup/wiki/installation#create-github-token).
 
-## .env
 1. Open the `.env` file inside your repository (for example with `vi`, `vim` or `nano`)
 2. Copy the new token into the `.env` file at `github_token`
 3. Add your username in `github_username`
