@@ -5,12 +5,12 @@ curl -Lsk 'https://github.com/Staubgeborener/klipper-backup/raw/main/install.sh'
 ```
 
 ***
-
-Now copy the `.env` file into your own repository:
+Now you change the URL for the remote:
 ```shell
-cp ./klipper-backup/.env.example ./repository-name/.env
+cd ./klipper-backup
+git remote set-url origin https://github.com/username/repository-name
 ```
-([Again](https://github.com/Staubgeborener/klipper-backup/wiki/Installation#clone-repository), `repository-name` is the name of **your** repository!)
+([Again](https://github.com/Staubgeborener/klipper-backup/wiki/Installation#clone-repository), `username` and `repository-name` is the name of **your** repository!)
 
 ***
 
