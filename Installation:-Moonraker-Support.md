@@ -3,7 +3,7 @@
 ```shell
 cd ~
 git clone https://github.com/Staubgeborener/klipper-backup
-cp ./klipper-backup/.env.example ./repository-name/.env
+cp ./klipper-backup/.env.example ./klipper-backup/.gitignore ./repository-name
 ```
 ([Again](https://github.com/Staubgeborener/klipper-backup/wiki/Installation#clone-repository), `repository-name` is the name of **your** repository!)
 
