@@ -5,14 +5,6 @@ cd ~
 git clone https://github.com/Staubgeborener/klipper-backup
 ```
 
-***
-Now you change the URL for the remote:
-```shell
-cd ./klipper-backup
-git remote set-url origin https://github.com/username/repository-name
-```
-([Again](https://github.com/Staubgeborener/klipper-backup/wiki/Installation#important-notice), `username` and `repository-name` is the name of **your** repository!)
-
 2. Now, add this section to your `moonraker.conf` to get latest updates:
 
 ```ini
@@ -33,4 +25,4 @@ primary_branch: main
 
 ***
 
-Let's move on: [Configuration](Configuration)
+Let's move on: [Set URL for remote](https://github.com/Staubgeborener/klipper-backup/wiki/Installation:-Set-URL-for-remote)
