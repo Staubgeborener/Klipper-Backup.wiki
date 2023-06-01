@@ -7,7 +7,7 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      null
     ]
   },
   "separator": ":",
