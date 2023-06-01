@@ -19,7 +19,7 @@ is_system_service: False
 primary_branch: main
 ```
 
-(Keep an eye to line #3 `path`)
+(Keep an eye to line #3 `path`, this one has to be replaced with your repository name)
 
 3. A firmware/machine restart is always good at this point.
 
