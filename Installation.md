@@ -31,4 +31,4 @@ Where `username` is your GitHub username and `repository-name` is the given name
 # Choose the way of implementation
 [1. For future moonraker updates (**recommended**)](Moonraker-Support)
 
-[2. Independent of moonraker (manual updates necessary, i.e. with shell)](_Manual-Updates)
+[2. Independent of moonraker (manual updates necessary, i.e. with shell)](Installation%3A-Manual-Updates)
