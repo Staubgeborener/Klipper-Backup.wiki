@@ -28,7 +28,7 @@ Where `username` is your GitHub username and `repository-name` is the given name
 
 **To avoid misunderstandings: On the next pages, your cloned repository will be referred to as `repository-name`.**
 
-# Now you have to choose the way of implementation
+# Choose the way of implementation
 [1. For future moonraker updates (**recommended**)](Moonraker-Support)
 
 [2. Independent of moonraker (manual updates necessary, i.e. with shell)](_Manual-Updates)
