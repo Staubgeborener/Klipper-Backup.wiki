@@ -3,7 +3,7 @@
 ```shell
 cd ~
 git clone https://github.com/Staubgeborener/klipper-backup
-./klipper-backup/install.sh
+chmod +x ./klipper-backup/*.sh && ./klipper-backup/install.sh
 ```
 
 2. Now, add this section to your `moonraker.conf` to get latest updates:
