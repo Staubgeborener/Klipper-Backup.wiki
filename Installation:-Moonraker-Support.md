@@ -25,4 +25,4 @@ primary_branch: main
 
 ***
 
-Let's move on: [Set URL for remote](https://github.com/Staubgeborener/klipper-backup/wiki/Installation:-Set-URL-for-remote)
+Let's move on: [Initialize GitHub repository](https://github.com/Staubgeborener/klipper-backup/wiki/Installation:-Initialize-GitHub-repository)
