@@ -2,6 +2,7 @@
   * [Installation](./Installation)
     * [Manual Updates](./Installation%3A-Manual-Updates)
     * [Moonraker Support](./Installation%3A-Moonraker-Support)
+    * [Set URL for remote](./Installation%3A-Set-URL-for-remote)
   * [Configuration](./Configuration)
   * [Execute](./Execute)
 
