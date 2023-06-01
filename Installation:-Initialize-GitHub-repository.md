@@ -1,8 +1,14 @@
-Now you change the URL for the remote:
+Now you need to initialize the GitHub repository:
 
 ```shell
 cd ~/klipper-backup
-git remote set-url origin https://github.com/username/repository-name
+sudo rm -r .git
+git init
+git add .
+git commit -m "create repository"
+git branch -M main
+git remote add origin https://github.com/username/repository-name.git
+git push -u origin main
 ```
 
 ([Again](https://github.com/Staubgeborener/klipper-backup/wiki/Installation#important-notice), `username` and `repository-name` is the name of **your** repository!)
