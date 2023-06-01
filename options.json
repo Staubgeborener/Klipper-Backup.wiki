@@ -7,12 +7,7 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md",
-      "Installation.md",
-      "Moonraker-Support.md",
-      "Manual-Updates.md",
-      "Configuration.md",
-      "Execute.md"
+      null
     ]
   },
   "separator": "_",
