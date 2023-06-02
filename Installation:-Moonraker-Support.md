@@ -24,6 +24,10 @@ primary_branch: main
 
 **How to use:** You can now update `klipper-backup` at any time via moonraker.
 
+Mainsail example: `Machine > Update Manager`
+
+![mainsail-update-manager](https://i.imgur.com/g9KVlN6.png)
+
 ***
 
 Let's move on: [Initialize GitHub repository](https://github.com/Staubgeborener/klipper-backup/wiki/Installation:-Initialize-GitHub-repository)
