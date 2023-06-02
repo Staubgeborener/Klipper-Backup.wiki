@@ -10,4 +10,4 @@ curl -Lsk 'https://github.com/Staubgeborener/klipper-backup/raw/main/install.sh'
 
 ***
 
-Let's move on: [Initialize GitHub repository](https://github.com/Staubgeborener/klipper-backup/wiki/Installation:-Initialize-GitHub-repository)
+Let's move on: [Initialize GitHub repository](Installation:-Initialize-GitHub-repository)
