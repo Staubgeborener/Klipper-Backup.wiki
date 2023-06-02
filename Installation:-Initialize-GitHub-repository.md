@@ -11,7 +11,7 @@ git remote add origin https://github.com/username/repository-name.git
 git push -u origin main
 ```
 
-([Again](https://github.com/Staubgeborener/klipper-backup/wiki/Installation#important-notice), `username` and `repository-name` is the name of **your** repository!)
+([Again](Installation#important-notice), `username` and `repository-name` is the name of **your** repository!)
 
 Now visit the repository URL on GitHub, you should see some files there.
 
