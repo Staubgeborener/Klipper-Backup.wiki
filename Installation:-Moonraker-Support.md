@@ -18,6 +18,8 @@ is_system_service: False
 primary_branch: main
 ```
 
+No sure how to edit files in terminal? See [this](https://github.com/Staubgeborener/klipper-backup/wiki/Configuration#how-can-i-edit-files-in-terminal).
+
 3. A firmware/machine restart is always good at this point.
 
 ***
