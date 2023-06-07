@@ -6,7 +6,7 @@ git clone https://github.com/Staubgeborener/klipper-backup
 chmod +x ./klipper-backup/*.sh && ./klipper-backup/install.sh
 ```
 
-2. Now, add this section to your `moonraker.conf` to get latest updates:
+2. Now, add this section to your `moonraker.conf` to get latest updates (not sure how to edit files in terminal? See [this](https://github.com/Staubgeborener/klipper-backup/wiki/Configuration#how-can-i-edit-files-in-terminal)):
 
 ```ini
 [update_manager client klipper-backup]
@@ -17,8 +17,6 @@ install_script: install.sh
 is_system_service: False
 primary_branch: main
 ```
-
-No sure how to edit files in terminal? See [this](https://github.com/Staubgeborener/klipper-backup/wiki/Configuration#how-can-i-edit-files-in-terminal).
 
 3. A firmware/machine restart is always good at this point.
 
