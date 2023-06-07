@@ -15,6 +15,16 @@ For example: Since I like to sort the files in appropriate folders, I have adjus
 There is also another hidden file which is called `.gitignore`. All filenames mentioned here will not be included in the backup and thus not uploaded to GitHub. This is important because you do not want to have sensitive data like passwords, tokens, etc. in a public backup.
 By default, the `.env` file and the `secrets.conf` are included in the `.gitignore` and can be extended accordingly.
 
+## How can I edit files in terminal?
+
+So let's say you want to use `nano` as your editor of choice, to edit the `.env` file with your personal information:
+1. Move into the `klipper-backup` directory: `cd ~/klipper-backup`
+2. Check if there is a hidden `.env` file inside this directory: `ls -la` (if not, pretty sure you didn't do what was described in the [wiki](https://github.com/Staubgeborener/klipper-backup/wiki/Installation#choose-the-way-of-implementation))
+3. Edit `.env` content with `nano`: `nano .env`
+4. Move with your arrow keys ↑ ← ↓ → to the important lines and copy/paste the important content inside (often the right mouse button is used to paste in ssh terminals)
+5. Save content and exit `nano` with `^X` (which means `CTRL+X`) -> `(Y)ES` -> `[Enter]`
+
+A small `nano` YouTube tutorial can be found [here](https://youtu.be/mE2YghYpBBE?t=57).
 ***
 
 Last, but not least: [Execute](execute)
