@@ -1,4 +1,10 @@
-There are two ways to run the script:
+There are three ways to run the script:
+## Shell
+Just start the script manually via the shell. Normally the script should already be executable if you have followed the wiki reasonably. Otherwise, do a `chmod +x ~/klipper-backup/script.sh`
+```shell
+~/klipper-backup/script.sh
+```
+
 ## cron
 Run the script when starting mainsailos respectively the 3d printer. Type `crontab -e` and add this line: 
 ```shell
