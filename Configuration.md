@@ -1,5 +1,4 @@
 ## .env
-
 Now you need your [GitHub token](https://github.com/Staubgeborener/klipper-backup/wiki/installation#create-github-token).
 
 1. Open the `.env` file inside your repository (for example with `vi`, `vim` or `nano`)
@@ -7,9 +6,15 @@ Now you need your [GitHub token](https://github.com/Staubgeborener/klipper-backu
 3. Add your username in `github_username`
 4. Change the `github_repository` to your backup repository name in GitHub (which was called `repository-name`)
 
-Adjust the remaining paths in the `.env` file where your files are located, or add even more file.  All files defined here (**note the pattern!** It must start with `path_` followed by the path) are considered in the backup. I am using the default paths.
+Adjust the remaining paths in the `.env` file where your files are located, or add even more file. All files defined here (**note the pattern!** It must start with `path_` followed by the path) are considered in the backup. I am using the default paths.
 
 For example: Since I like to sort the files in appropriate folders, I have adjusted the parameter `backup_folder` with `klipper`. In this case, all klipper files are stored inside a folder which is called `klipper`. You could also use `backup_folder=.` for example - with this kind of pattern, all klipper files are located directly inside your backup repository instead of an extra folder. You can play around with this parameter.
+
+It's also possible to back up whole directories instead of single files. To do so, the part in the `.env` file has to look like this:
+```
+path_klipperdata=/home/pi/printer_data/
+```
+This will back up all files inside the `printer_data` folder.
 
 ## .gitignore
 There is also another hidden file which is called `.gitignore`. All filenames mentioned here will not be included in the backup and thus not uploaded to GitHub. This is important because you do not want to have sensitive data like passwords, tokens, etc. in a public backup. This also means that this file prevents your token from being [revoked](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation#token-revoked-when-pushed-to-a-public-repository-or-public-gist).
