@@ -23,6 +23,6 @@ Copy the new token, you will need this later.
 **To avoid misunderstandings: On the next pages, your repository hosted on GitHub will be referred to as `repository-name`.**
 
 # Choose the way of implementation
-[1. For future moonraker updates (:warning:**recommended**:warning:)](Installation%3A-Moonraker-Support)
+[1. For future moonraker updates](Installation%3A-Moonraker-Support) (:warning:**[currently broken](https://github.com/Staubgeborener/klipper-backup/issues/6)**:warning:)
 
 [2. Independent of moonraker (manual updates necessary, i.e. with shell)](Installation%3A-Manual-Updates)
