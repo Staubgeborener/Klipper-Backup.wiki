@@ -30,4 +30,6 @@ timeout: 90.0
 verbose: True
 ```
 
+(Keep in mind: If you use this macro like this, replace the user `pi` with your username if necessary.)
+
 ![klipper-backup-macro-image](https://i.imgur.com/UglWf6t.png)
