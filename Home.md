@@ -5,3 +5,5 @@
 [2. Configuration](configuration)
 
 [3. Execute](execute)
+
+If there are any unanswered questions, I would suggest watching the [YouTube video](https://www.youtube.com/watch?v=fR2jIegqv3A) of Minimal 3DP _before_ opening an issue.
