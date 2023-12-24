@@ -5,6 +5,8 @@ Just start the script manually via the shell. Normally the script should already
 ~/klipper-backup/script.sh
 ```
 
+The script automatically uses the current timestamp as the commit message. If you want to customize this, you can either call the script as follows `~/klipper-backup/script.sh "this is my own commit message"` or adjust the corresponding [line](https://github.com/Staubgeborener/klipper-backup/blob/main/script.sh#L30C52-L30C52) in the `script.sh` file. This is completely optional.
+
 ## cron
 Run the script when starting mainsailos respectively the 3d printer. Type `crontab -e` and add this line: 
 ```shell
