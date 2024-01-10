@@ -21,4 +21,4 @@ Mainsail example: `Machine > Update Manager`
 
 ***
 
-Let's move on: [Execute](https://github.com/Staubgeborener/klipper-backup/wiki/Execute)
+Let's move on: [Execute](Execute)
