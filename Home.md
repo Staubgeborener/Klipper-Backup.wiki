@@ -4,7 +4,7 @@
 
 [2. Configuration](Installation%3A-Configuration)
 
-[3. Update via moonraker](../Installation%3A-Moonraker-Support) or [manual](../Installation%3A-Manual-Updates)
+[3. Update via moonraker](../wiki/Installation%3A-Moonraker-Support) or [manual](../wiki/Installation%3A-Manual-Updates)
 
 [4. Execute](execute)
 
