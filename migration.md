@@ -6,3 +6,24 @@ Unfortunately, there is no migration script to automate this process, but the st
 3. Delete the old `klipper-backup` folder: `sudo rm-r ~/klipper-backup`
 4. Clone the new `klipper-backup` version: `git clone https://github.com/Staubgeborener/klipper-backup.git && cp ./klipper-backup/.env.example ./klipper-backup/.env`
 5. Now use the information from your `.env` backup file and edit the `.env` file. You can still use your old token, for example. **But please be patient about the new `.env` syntax! DON'T just copy the old `.env` file into the new folder, this will NOT work!** Just look how your old `.env` looks `cat ~/.env`, the new one `cat ~/klipper-backup/.env` and read [this section](Installation%3A-Configuration#env)
+
+***
+
+Well, a simple script could be something like this
+```shell
+#!/bin/bash
+cd ~
+cp ~/klipper-backup/.env ~
+sudo rm-r ~/klipper-backup
+git clone https://github.com/Staubgeborener/klipper-backup.git && cp ./klipper-backup/.env.example ./klipper-backup/.env
+
+old_github_token=$(grep "^github_token=" ~/.env | cut -d '=' -f2)
+old_github_username=$(grep "^github_username=" ~/.env | cut -d '=' -f2)
+old_github_repository=$(grep "^github_repository=" ~/.env | cut -d '=' -f2)
+
+sed -i "s/github_token=.*/github_token=$old_github_token/" ~/klipper-backup/.env
+sed -i "s/github_username=.*/github_username=$old_github_username/" ~/klipper-backup/.env
+sed -i "s/github_repository=.*/github_repository=$old_github_repository/" ~/klipper-backup/.env
+
+echo "NOW EDIT THE PATH_ PARAMETERS IN YOUR NEW .env !"
+```
