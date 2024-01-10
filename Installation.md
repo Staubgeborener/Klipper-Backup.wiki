@@ -24,9 +24,6 @@ Copy the new token, you will need this later.
 
 [Now edit your `.env` file](Installation%3A-Configuration#env).
 
-# Important notice
-**To avoid misunderstandings: On the next pages, your repository hosted on GitHub will be referred to as `repository-name`.**
-
 # Choose the way of implementation
 [1. For future moonraker updates](Installation%3A-Moonraker-Support) (**clearly recommended**)
 
