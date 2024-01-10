@@ -2,7 +2,6 @@
   * [Installation](./Installation)
     * [Moonraker Support](./Installation%3A-Moonraker-Support)
     * [Manual Updates](./Installation%3A-Manual-Updates)
-    * [Initialize GitHub repository](./Installation%3A-Initialize-GitHub-repository)
   * [Configuration](./Configuration)
   * [Execute](./Execute)
 
