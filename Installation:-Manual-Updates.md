@@ -1,13 +1,11 @@
-This one is pretty simple, run the installation script:
+In case you don't want to use the moonraker update manager, you can update the script yourself.
 
+If the script is executed (e.g. with `./script.sh`) and a new update is available, you will be notified with the following message
+> Klipper-backup is not up to date, consider making a git pull to update
+
+To do so:
 ```shell
-curl -Lsk 'https://github.com/Staubgeborener/klipper-backup/raw/main/install.sh' | bash
+cd ~/klipper-backup && git pull
 ```
 
-***
-
-**How to use:** The only way to update this script at this point is to run `./install.sh` from your repository now and then. The script is not only used for installation, but also checks whether there are current updates. A more elegant way is to use [moonraker](Installation%3A-Moonraker-Support).
-
-***
-
-Let's move on: [Initialize GitHub repository](Installation%3A-Initialize-GitHub-repository)
+Let's move on: [Execute](https://github.com/Staubgeborener/klipper-backup/wiki/Execute)
