@@ -8,4 +8,4 @@ To do so:
 cd ~/klipper-backup && git pull
 ```
 
-Let's move on: [Execute](https://github.com/Staubgeborener/klipper-backup/wiki/Execute)
+Let's move on: [Execute](Execute)
