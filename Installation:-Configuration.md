@@ -42,4 +42,4 @@ So let's say you want to use `nano` as your editor of choice (you can use whatev
 A small `nano` YouTube tutorial can be found [here](https://youtu.be/mE2YghYpBBE?t=57).
 ***
 
-Last, but not least: [Execute](execute)
+Ready? Now decide how you want to update the script in the future: [Choose the way of implementation](Installation#choose-the-way-of-implementation)
