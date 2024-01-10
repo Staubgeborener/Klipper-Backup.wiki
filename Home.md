@@ -14,7 +14,7 @@
 
 ***
 
-[Addition: Migration from version < 1.0 to 1.0](Migration)
+[Migration from version < 1.0 to 1.0](Migration)
 
 ***
 
