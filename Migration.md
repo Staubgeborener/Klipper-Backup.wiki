@@ -1,6 +1,6 @@
 ## This is for users who have used `klipper-backup` before release 1.0
 
-Unfortunately, there is no migration script to automate this process, but the steps are very clear:
+The steps are very clear:
 1. Go into your home directory: `cd ~`
 2. Backup you `.env`: `cp ~/klipper-backup/.env ~` (you can use some old information later)
 3. Delete the old `klipper-backup` folder: `sudo rm-r ~/klipper-backup`
