@@ -5,6 +5,7 @@ Now you need your [GitHub token](https://github.com/Staubgeborener/klipper-backu
 2. Copy the new token into the `.env` file at `github_token`
 3. Add your username in `github_username`
 4. Change the `github_repository` to your backup repository name in GitHub (which was called `repository-name`)
+5. The parameter `commit_username=""` and `commit_email=""` are optional. You can change the commit username for the commit history here, for example `commit_username="backup user"`, if it is left empty, the script will use `whoami` for the current user
 
 Adjust the remaining paths in the `.env` file where your files are located, or add even more file. All files defined here (**note the pattern!** It must start with `path_` followed by the path) are considered in the backup. I am using the default paths. You can also comment out content inside the `.env` file with `#`, for example this here will use `path_klipperdata` but ignores `path_macroscfg`:
 ```
