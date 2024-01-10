@@ -22,7 +22,7 @@ Copy the new token, you will need this later.
 # Install klipper-backup
 `git clone https://github.com/Staubgeborener/klipper-backup.git && cp ./klipper-backup/.env.example ./klipper-backup/.env`
 
-[Now edit your `.env` file](https://github.com/Staubgeborener/klipper-backup/wiki/Configuration#env).
+[Now edit your `.env` file](Installation%3A-Configuration#env).
 
 # Important notice
 **To avoid misunderstandings: On the next pages, your repository hosted on GitHub will be referred to as `repository-name`.**
