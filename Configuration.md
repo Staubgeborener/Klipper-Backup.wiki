@@ -8,17 +8,22 @@ Now you need your [GitHub token](https://github.com/Staubgeborener/klipper-backu
 
 Adjust the remaining paths in the `.env` file where your files are located, or add even more file. All files defined here (**note the pattern!** It must start with `path_` followed by the path) are considered in the backup. I am using the default paths. You can also comment out content inside the `.env` file with `#`, for example this here will use `path_klipperdata` but ignores `path_macroscfg`:
 ```
-path_klipperdata=/home/pi/printer_data/
-#path_macroscfg=/home/pi/macros/
+path_klipperdata=printer_data/config/*
+#path_macroscfg=printer_data/macros/*
 ```
 
 For example: Since I like to sort the files in appropriate folders, I have adjusted the parameter `backup_folder` with `klipper`. In this case, all klipper files are stored inside a folder which is called `klipper`. You could also use `backup_folder=.` for example - with this kind of pattern, all klipper files are located directly inside your backup repository instead of an extra folder. You can play around with this parameter.
 
 It's also possible to back up whole directories instead of single files. To do so, the part in the `.env` file has to look like this:
 ```
-path_klipperdata=/home/pi/printer_data/
+path_klipperdata=printer_data/config/*
 ```
 This will back up all files inside the `printer_data` folder.
+
+To back up a single file, use this syntax:
+```
+path_singlefile=printer_data/config/singlefile.cfg
+```
 
 ## .gitignore
 There is also another hidden file which is called `.gitignore`. All filenames mentioned here will not be included in the backup and thus not uploaded to GitHub. This is important because you do not want to have sensitive data like passwords, tokens, etc. in a public backup. This also means that this file prevents your token from being [revoked](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation#token-revoked-when-pushed-to-a-public-repository-or-public-gist).
