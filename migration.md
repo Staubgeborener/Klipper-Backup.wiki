@@ -1,4 +1,4 @@
-**This is for users who have used `klipper-backup` before release 1.0**.
+## This is for users who have used `klipper-backup` before release 1.0
 
 Unfortunately, there is no migration script to automate this process, but the steps are very clear:
 1. Go into your home directory: `cd ~`
