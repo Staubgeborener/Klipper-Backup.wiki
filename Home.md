@@ -2,8 +2,10 @@
 
 [1. Installation](installation)
 
-[2. Configuration](configuration)
+[2. Configuration](Installation%3A-Configuration)
 
-[3. Execute](execute)
+[3. Update via moonraker](../Installation%3A-Moonraker-Support) or [manual](../Installation%3A-Manual-Updates)
+
+[4. Execute](execute)
 
 If there are any unanswered questions, I would suggest watching the [YouTube video](https://www.youtube.com/watch?v=fR2jIegqv3A) of Minimal 3DP _before_ opening an issue.
