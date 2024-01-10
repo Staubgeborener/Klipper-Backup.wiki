@@ -1,8 +1,8 @@
   * [Home](./Home)
   * [Installation](./Installation)
+    * [Configuration](./Installation%3A-Configuration)
     * [Moonraker Support](./Installation%3A-Moonraker-Support)
     * [Manual Updates](./Installation%3A-Manual-Updates)
-  * [Configuration](./Configuration)
   * [Execute](./Execute)
 
 
