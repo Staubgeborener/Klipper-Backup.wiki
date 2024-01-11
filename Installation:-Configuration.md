@@ -13,7 +13,7 @@ path_klipperdata=printer_data/config/*
 #path_macroscfg=printer_data/macros/*
 ```
 
-For example: Since I like to sort the files in appropriate folders, I have adjusted the parameter `backup_folder` with `klipper`. In this case, all klipper files are stored inside a folder which is called `klipper`. You could also use `backup_folder=.` for example - with this kind of pattern, all klipper files are located directly inside your backup repository instead of an extra folder. You can play around with this parameter.
+For example: Since I like to sort the files in appropriate folders, I have adjusted the parameter `backup_folder` with `klipper`. In this case, all klipper files are stored inside a folder which is called `klipper`.
 
 It's also possible to back up whole directories instead of single files. To do so, the part in the `.env` file has to look like this:
 ```
