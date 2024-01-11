@@ -32,6 +32,6 @@ To add this repository to moonraker's update manager for easy updating, you need
 type: git_repo
 path: ~/klipper-backup
 origin: https://github.com/Staubgeborener/klipper-backup.git
-is_system_service: False
+managed_services: klipper
 primary_branch: main
 ```
