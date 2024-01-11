@@ -1,4 +1,4 @@
-Add this section to your `moonraker.conf` to get latest updates (not sure how to edit files in terminal? See [this](https://github.com/Staubgeborener/klipper-backup/wiki/Configuration#how-can-i-edit-files-in-terminal)):
+Add this section to your `moonraker.conf` to get latest updates (not sure how to edit files in terminal? See [this](../Installation%3A-Configuration#how-can-i-edit-files-in-terminal)):
 
 ```ini
 [update_manager klipper-backup]
