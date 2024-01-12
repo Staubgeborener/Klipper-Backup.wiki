@@ -8,7 +8,7 @@ Now you need your [GitHub token](https://github.com/Staubgeborener/klipper-backu
 5. The parameter `commit_username=""` and `commit_email=""` are optional. You can change the commit username for the commit history here, for example `commit_username="backup user"`, if it is left empty, the script will use `whoami` for the current user
 
 Adjust the remaining paths in the `.env` file where your files are located, or add even more file. All files defined here (**note the pattern!** It must start with `path_` followed by the path) are considered in the backup. I am using the default paths. You can also comment out content inside the `.env` file with `#`, for example this here will use `path_klipperdata` but ignores `path_macroscfg`:
-```
+```ini
 path_klipperdata=printer_data/config/*
 #path_macroscfg=printer_data/macros/*
 ```
@@ -16,13 +16,13 @@ path_klipperdata=printer_data/config/*
 For example: Since I like to sort the files in appropriate folders, I have adjusted the parameter `backup_folder` with `klipper`. In this case, all klipper files are stored inside a folder which is called `klipper`.
 
 It's also possible to back up whole directories instead of single files. To do so, the part in the `.env` file has to look like this:
-```
+```ini
 path_klipperdata=printer_data/config/*
 ```
 This will back up all files inside the `printer_data` folder.
 
 To back up a single file, use this syntax:
-```
+```ini
 path_singlefile=printer_data/config/singlefile.cfg
 ```
 
