@@ -14,7 +14,7 @@ Well, a simple script could be something like this
 #!/bin/bash
 cd ~
 cp ~/klipper-backup/.env ~
-sudo rm-r ~/klipper-backup
+sudo rm -r ~/klipper-backup
 git clone https://github.com/Staubgeborener/klipper-backup.git && chmod +x ./klipper-backup/script.sh && cp ./klipper-backup/.env.example ./klipper-backup/.env
 
 old_github_token=$(grep "^github_token=" ~/.env | cut -d '=' -f2)
@@ -25,5 +25,5 @@ sed -i "s/github_token=.*/github_token=$old_github_token/" ~/klipper-backup/.env
 sed -i "s/github_username=.*/github_username=$old_github_username/" ~/klipper-backup/.env
 sed -i "s/github_repository=.*/github_repository=$old_github_repository/" ~/klipper-backup/.env
 
-echo "NOW EDIT THE PATH_ PARAMETERS IN YOUR NEW .env !"
+echo -e "$(tput setaf 1)NOW EDIT THE PATH_ PARAMETERS IN YOUR NEW .env !$(tput sgr0)"
 ```
