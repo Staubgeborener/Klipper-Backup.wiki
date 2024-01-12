@@ -12,10 +12,12 @@
       You will need to get a GitHub token (classic or Fine-grained, either works) just ensure you have set access to the repository and have push/pull & commit permissions.
       For more info on classic and fine-grained PATS, see the following: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens
 
-     ### *Make sure you note down your access token, as once you close out of the window, you cannot retrieve it again and will have to make a new one.
+> [!CAUTION]
+> *Make sure you note down your access token, as once you close out of the window, you cannot retrieve it again and will have to make a new one.
 
-      Next, add your GitHub username and the name of the repository that you are going to create soon.
-      To save the changes made in nano do `ctrl + s` then `ctrl + x`
+
+Next, add your GitHub username and the name of the repository that you are going to create soon.
+To save the changes made in nano do `ctrl + s` then `ctrl + x`
 
   4. Next to create the repository:
      - In the upper-right corner of any page in GitHub, select +, then click New repository.
