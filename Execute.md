@@ -18,6 +18,9 @@ Here is a one-liner which automatically creates the entry in cron:
 crontab -l | { cat; echo "@reboot /home/pi/klipper-backup/script.sh"; } | crontab -
 ```
 
+> [!NOTE]  
+> Keep in mind: If you use the cron like this, replace the user `pi` with your username if necessary.
+
 ## Klipper macro
 I created a klipper macro `[gcode_macro update_git]` to run the backup manually in the mainsailos gui. This requires the [G-Code Shell Command Extension](https://github.com/th33xitus/kiauh/blob/master/docs/gcode_shell_command.md) which you can get very easily through [KIAUH](https://github.com/th33xitus/kiauh).
 A klipper macro can look like this:
@@ -32,6 +35,7 @@ timeout: 90.0
 verbose: True
 ```
 
-(Keep in mind: If you use this macro like this, replace the user `pi` with your username if necessary.)
+> [!NOTE]  
+> Keep in mind: If you use this macro like this, replace the user `pi` with your username if necessary.
 
 ![klipper-backup-macro-image](https://i.imgur.com/UglWf6t.png)
