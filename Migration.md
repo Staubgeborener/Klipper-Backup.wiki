@@ -15,7 +15,7 @@ Well, a simple script could be something like this
 cd ~
 cp ~/klipper-backup/.env ~
 sudo rm-r ~/klipper-backup
-git clone https://github.com/Staubgeborener/klipper-backup.git && cp ./klipper-backup/.env.example ./klipper-backup/.env
+git clone https://github.com/Staubgeborener/klipper-backup.git && chmod +x ./klipper-backup/script.sh && cp ./klipper-backup/.env.example ./klipper-backup/.env
 
 old_github_token=$(grep "^github_token=" ~/.env | cut -d '=' -f2)
 old_github_username=$(grep "^github_username=" ~/.env | cut -d '=' -f2)
