@@ -1,6 +1,7 @@
 There are three ways to run the script:
 ## Shell
-Just start the script manually via the shell. Normally the script should already be executable if you have followed the wiki reasonably. Otherwise, do a `chmod +x ~/klipper-backup/script.sh`
+Just start the script manually via the shell.
+
 ```shell
 ~/klipper-backup/script.sh
 ```
