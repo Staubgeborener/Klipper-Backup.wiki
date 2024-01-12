@@ -9,7 +9,7 @@ The steps are very clear:
 
 ***
 
-Well, a simple script could be something like this
+A simple script could be something like this
 ```shell
 #!/bin/bash
 cd ~
@@ -26,4 +26,8 @@ sed -i "s/github_username=.*/github_username=$old_github_username/" ~/klipper-ba
 sed -i "s/github_repository=.*/github_repository=$old_github_repository/" ~/klipper-backup/.env
 
 echo -e "$(tput setaf 1)NOW EDIT THE PATH_ PARAMETERS IN YOUR NEW .env !$(tput sgr0)"
+```
+I have created a [gist](https://gist.github.com/Staubgeborener/53be20d08afee07f50bed20ee4d229a4) with this script, so you can run it automatically with the following command:
+```shell
+bash <(curl -sL https://gist.githubusercontent.com/Staubgeborener/53be20d08afee07f50bed20ee4d229a4/raw/0a455f891dc8c843b4964bbb3a0f835d3ad7b43a/klipper-backup-migration.sh)
 ```
