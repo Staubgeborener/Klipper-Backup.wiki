@@ -20,7 +20,7 @@ The most important part in the next window is here to give the repository a name
 Copy the new token, you will need this later.
 
 # Install klipper-backup
-`git clone https://github.com/Staubgeborener/klipper-backup.git && cp ./klipper-backup/.env.example ./klipper-backup/.env`
+`git clone https://github.com/Staubgeborener/klipper-backup.git && chmod +x ./klipper-backup/script.sh && cp ./klipper-backup/.env.example ./klipper-backup/.env`
 
 [Now edit your `.env` file](Installation%3A-Configuration#env).
 
