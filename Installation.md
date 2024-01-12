@@ -1,3 +1,6 @@
+> [!TIP]  
+> These instructions will guide you through the setup in detail. For a shorter version with recommended settings, I recommend the [tl;dr version](https://github.com/Staubgeborener/klipper-backup/wiki/tldr).
+
 # git
 This step should be clear to everyone, you need [git](https://git-scm.com/download/linux) for all this.
 
