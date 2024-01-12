@@ -1,7 +1,7 @@
 ## Installation
   1. Clone the repo and copy .env.example to .env:
      ```shell
-     git clone https://github.com/Staubgeborener/klipper-backup.git && chmod +x ./klipper-backup/script.sh && cp ./klipper-backup/.env.example ./klipper-backup/.env`
+     git clone https://github.com/Staubgeborener/klipper-backup.git && chmod +x ./klipper-backup/script.sh && cp ./klipper-backup/.env.example ./klipper-backup/.env
      ```
   2. Navigate into the klipper-backup folder `cd klipper-backup` and edit the .env file: `nano .env` inside .env, edit the following lines:
      ```ini
