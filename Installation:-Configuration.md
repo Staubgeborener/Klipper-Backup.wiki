@@ -19,7 +19,7 @@ It's also possible to back up whole directories instead of single files. To do s
 ```ini
 path_klipperdata=printer_data/config/*
 ```
-This will back up all files inside the `printer_data` folder.
+This will back up all files inside the `printer_data` folder. If you are interested in subfolders, read [this Q&A](https://github.com/Staubgeborener/klipper-backup/wiki/Questions-and-Answers#question-i-want-to-push-folders-recursively-with-subfolders-how-does-it-work).
 
 To back up a single file, use this syntax:
 ```ini
