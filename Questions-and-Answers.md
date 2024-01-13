@@ -2,8 +2,6 @@
 
 **Answer:** No. You can write anything you want here, `path_klipperdata` is just as correct as `path_whateveriwant`, the script only looks for the pattern `path_`.
 
-***
-
 ## Question: I want to push folders recursively with subfolders, how does it work?
 
 **Answer:** In the .env file, manually add each folder to be pushed. Do not expect `path_singlefile=printer_data/config/*` to push all subfolders in `/config/`! This is not the case. So if, for example, you now have subfolders `1` and `2` in `/config/` and these should also be pushed, then adapt your .env as follows
@@ -12,8 +10,6 @@ path_klipperdata=printer_data/config/*
 path_myfolderone=printer_data/config/1/*
 path_myfoldertwo=printer_data/config/2/*
 ```
-
-***
 
 ## Question: How do I restore a backup?
 
