@@ -1,5 +1,7 @@
 # This wiki provides a complete step-by-step guide to set up [klipper-backup 💾](https://github.com/Staubgeborener/klipper-backup). This guide is specified for the implementation on a Unix system.
 
+## The long version:
+
 [1. Installation](installation)
 
 [2. Configuration](Installation%3A-Configuration)
@@ -9,6 +11,7 @@
 [4. Execute](execute)
 
 ***
+## The short version:
 
 [Addition: The tl;dr version](tldr)
 
