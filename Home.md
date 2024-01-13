@@ -10,16 +10,13 @@
 
 [4. Execute](execute)
 
-***
 ## The short version:
 
-[Addition: The tl;dr version](tldr)
+[The tl;dr version](tldr)
 
-***
+## Addition:
 
 [Migration from version < 1.0 to 1.0](Migration)
-
-***
 
 [Q&A](Questions-and-Answers)
 
