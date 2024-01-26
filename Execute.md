@@ -11,12 +11,7 @@ The script automatically uses the current timestamp as the commit message and au
 ## cron
 Run the script when starting mainsailos respectively the 3d printer. Type `crontab -e` and add this line: 
 ```shell
-@reboot sleep 60 && $HOME/klipper-backup/script.sh
-```
-
-Here is a one-liner which automatically creates the entry in cron:
-```shell
-crontab -l | { cat; echo "@reboot /home/pi/klipper-backup/script.sh"; } | crontab -
+@reboot sleep 60 && /home/pi/klipper-backup/script.sh
 ```
 
 > [!NOTE]  
